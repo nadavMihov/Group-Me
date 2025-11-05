@@ -2,7 +2,7 @@ from typing import Callable
 
 
 def mod_three(num: int) -> int:
-    """calculates mod 3 of numb"""
+    """calculates mod 3 of num"""
     return num % 3
 
 
@@ -14,7 +14,7 @@ def group(f: Callable, x: list) -> dict:
     out: dict = {}
     for val in x:
         calc = f(val)
-        if calc in out.keys():
+        if calc in out:
             out[calc] += [val]
         else:
             out[calc] = [val]
